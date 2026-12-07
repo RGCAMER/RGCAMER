@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 6, 2026** — Shipped three zero-dependency Python CLIs today: [mcp-doctor](https://github.com/RGCAMER/mcp-doctor) audits MCP client configs for broken servers, unpinned packages and leaked API keys, [skilllint](https://github.com/RGCAMER/skilllint) scores Agent Skills before an agent ever loads them, and [envleak](https://github.com/RGCAMER/envleak) finds secrets in the working tree and in every commit already pushed. Next up: tightening the publishing pipeline that keeps client accounts running day to day.
+**December 7, 2026** — Publishing day: four new platform-update articles live on [teamtox.com](https://teamtox.com) (Meta One subscriptions, Gemini 4 Live, YouTube monetization rules, GitHub access tokens), each one requested for indexing, and the next batch of short-form videos queued for client accounts. Yesterday's three CLIs stay the base I build on: the next job is wiring that tooling into the publishing pipeline I run every day.
 
 ## What I work on
 
