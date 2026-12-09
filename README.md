@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 8, 2026** — Three more zero-dependency CLIs shipped today: [handle-audit](https://github.com/RGCAMER/handle-audit) checks a username across 20 platforms before you build a brand on it, [comment-triage](https://github.com/RGCAMER/comment-triage) sorts Arabic and Egyptian comments into spam, insult, lead or question with the reason for every label, and [imposter-scan](https://github.com/RGCAMER/imposter-scan) hunts lookalike accounts for a brand handle. Teamtox widened its reach the same day: a content-protection press release on openPR and Dev.to, and eight new pages on the site's platform-update feed. RGC Notes picked up an MIT license.
+**December 9, 2026** — No new repos today: the day went into the publishing machine behind Teamtox. Video scheduling moved onto the new per-page timetable, five of yesterday's six new articles are now indexed in Google, and the two operating memos that track the site and the video queue were split apart and refreshed. Next on the code side is folding the new CLIs into that pipeline.
 
 ## What I work on
 
