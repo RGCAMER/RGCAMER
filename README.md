@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 11, 2026** — Five shorts out on the Egypt news channel before noon: the 2027 secondary-school exam forms, the prime minister's warning to traders after the diesel move, the Imbaba building collapse, three new Digital Egypt services, and the scheduled power cuts across three governorates and Badr City. Two new platform-update articles went live on teamtox.com in Arabic and English. No new code this week; folding the CLIs into this pipeline is still the next build.
+**December 12, 2026** — Five shorts out on the Egypt news channel by noon: the IMF's $2.3bn disbursement, the cash-support scheme before Tuesday's government meeting, the cold snap due Tuesday, a fishing boat that capsized in the Nile at Maadi, and five children drowned in Beni Suef. Publishing ran across every page all morning; the code side is still waiting on one job, wiring the CLIs into this pipeline.
 
 ## What I work on
 
