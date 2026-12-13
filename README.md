@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 12, 2026** — Five shorts out on the Egypt news channel by noon: the IMF's $2.3bn disbursement, the cash-support scheme before Tuesday's government meeting, the cold snap due Tuesday, a fishing boat that capsized in the Nile at Maadi, and five children drowned in Beni Suef. Publishing ran across every page all morning; the code side is still waiting on one job, wiring the CLIs into this pipeline.
+**December 13, 2026** — Four shorts out on the Egypt news channel by noon: the widening probe into the Maadi boat sinking, a thunderstorm and dust warning, 67 venomous snakes seized at Cairo airport, and the pound sliding against the dollar after the IMF approval. Two more stories went out on Facebook only, including a newly discovered tomb at Luxor. Publishing has run every page all morning; the code side is still waiting on one job, wiring the CLIs into this pipeline.
 
 ## What I work on
 
