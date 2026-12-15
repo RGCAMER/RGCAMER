@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 14, 2026** — Two shorts live on the Egypt news channel this morning: new rules for heavy-truck loads, and a consumer-protection crackdown with fines up to EGP 500k. A Ministry of Finance story went out as a Facebook reel, and the film pages kept their schedules. Publishing is the whole day again; the code side is still waiting on one job, wiring the CLIs into this pipeline.
+**December 15, 2026** — New page live today: Tarteel Al-Haram, short recitations from the two holy mosques' broadcasts, twelve reels out by noon on an hourly schedule. The Egypt news channel kept its queue moving until YouTube's daily upload limit stopped it, and the film and security pages ran their slots as usual.
 
 ## What I work on
 
