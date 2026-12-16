@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 15, 2026** — New page live today: Tarteel Al-Haram, short recitations from the two holy mosques' broadcasts, twelve reels out by noon on an hourly schedule. The Egypt news channel kept its queue moving until YouTube's daily upload limit stopped it, and the film and security pages ran their slots as usual.
+**December 16, 2026** — YouTube's daily upload cap lifted, so the Egypt news channel cleared its backlog: five shorts out by mid-morning, from the settlement-law amendments and the Egypt–Turkey defence roadmap to Sisi's 45%-by-2028 renewables target and the cash-support pilot in Beheira. Tarteel Al-Haram moved onto its real cadence, three to five reels a day at prayer times, and the film pages cleared the four titles stuck from yesterday.
 
 ## What I work on
 
