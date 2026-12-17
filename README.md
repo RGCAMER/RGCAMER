@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 16, 2026** — YouTube's daily upload cap lifted, so the Egypt news channel cleared its backlog: five shorts out by mid-morning, from the settlement-law amendments and the Egypt–Turkey defence roadmap to Sisi's 45%-by-2028 renewables target and the cash-support pilot in Beheira. Tarteel Al-Haram moved onto its real cadence, three to five reels a day at prayer times, and the film pages cleared the four titles stuck from yesterday.
+**December 17, 2026** — Two channels settled into a real rhythm today. The flight-disaster podcast Asl El Hekaya moved to two slots a day and shipped episode 13 at noon (Flight 587, the rudder that came off over Queens), while the Egypt news channel came back from its upload cap with two verified shorts and a third held for review. Eleven videos are queued across the film pages for the rest of the day.
 
 ## What I work on
 
