@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 17, 2026** — Two channels settled into a real rhythm today. The flight-disaster podcast Asl El Hekaya moved to two slots a day and shipped episode 13 at noon (Flight 587, the rudder that came off over Queens), while the Egypt news channel came back from its upload cap with two verified shorts and a third held for review. Eleven videos are queued across the film pages for the rest of the day.
+**December 18, 2026** — Three shorts out on the Egypt news channel this morning: short selling opening on the Egyptian Exchange, the central bank holding rates at 20%, and the Cairo-brokered police training deal for Gaza. The flight-disaster podcast held its noon slot with episode 15 (Flight 5481, the rudder set wrong), and Tarteel Al-Haram kept its dawn and noon reels. YouTube's daily upload cap is now the binding constraint, not the queue.
 
 ## What I work on
 
