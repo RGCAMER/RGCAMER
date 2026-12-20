@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 19, 2026** — The upload cap let go, so the Egypt news channel cleared nine shorts by noon: the 9,355-job posting, groundwater in Al-Sahwa, new radar placements, pensions, LRT jobs, commodity prices, first-term exams, subsidy appeals, and the private-sector minimum wage rising to EGP 8,500 from January. Tarteel Al-Haram held its dawn and noon reels, and the security page ran both its slots.
+**December 20, 2026** — A light Sunday, run to the timetable: one news short this morning (the community-teaching incentive under the 2007 cadre law), the flight-disaster podcast's episode 19 at noon (Flight 3591), Tarteel Al-Haram's dawn and noon recitations, and the daily film post. The rest of the day is queued behind those slots.
 
 ## What I work on
 
