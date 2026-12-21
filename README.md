@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 20, 2026** — A light Sunday, run to the timetable: one news short this morning (the community-teaching incentive under the 2007 cadre law), the flight-disaster podcast's episode 19 at noon (Flight 3591), Tarteel Al-Haram's dawn and noon recitations, and the daily film post. The rest of the day is queued behind those slots.
+**December 21, 2026** — One news short this morning (the new government jobs platform replacing the old portal), the flight-disaster podcast's episode 21 at noon, Tarteel Al-Haram's dawn and noon recitations, and the film page's day 48. The podcast is also building a buffer now: episodes 35 and 36 are uploaded and scheduled into next week, so a bad upload day no longer leaves the slot empty.
 
 ## What I work on
 
