@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 21, 2026** — One news short this morning (the new government jobs platform replacing the old portal), the flight-disaster podcast's episode 21 at noon, Tarteel Al-Haram's dawn and noon recitations, and the film page's day 48. The podcast is also building a buffer now: episodes 35 and 36 are uploaded and scheduled into next week, so a bad upload day no longer leaves the slot empty.
+**December 22, 2026** — Six shorts out on the Egypt news channel before eight, from light-rail discounts and the bread price holding at 20 piastres to ten suspended rail trips across the Delta from 25 December. Tarteel Al-Haram kept its dawn and noon recitations, the film page hit day 51, and the Teamtox series restarted at #94.
 
 ## What I work on
 
