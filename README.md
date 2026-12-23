@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 22, 2026** — Six shorts out on the Egypt news channel before eight, from light-rail discounts and the bread price holding at 20 piastres to ten suspended rail trips across the Delta from 25 December. Tarteel Al-Haram kept its dawn and noon recitations, the film page hit day 51, and the Teamtox series restarted at #94.
+**December 23, 2026** — Three shorts on the Egypt news channel by mid-morning: the bread subsidy holding at 90 grams and 20 piastres, the new poverty figures from the 2023/24 income survey, and the Salamtak medical discounts from 2027. Eleven videos are built for the pages today and nine are already scheduled, so the film and village pages are back on their normal cadence after yesterday's timing slip.
 
 ## What I work on
 
