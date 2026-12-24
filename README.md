@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 23, 2026** — Three shorts on the Egypt news channel by mid-morning: the bread subsidy holding at 90 grams and 20 piastres, the new poverty figures from the 2023/24 income survey, and the Salamtak medical discounts from 2027. Eleven videos are built for the pages today and nine are already scheduled, so the film and village pages are back on their normal cadence after yesterday's timing slip.
+**December 24, 2026** — Three shorts on the Egypt news channel: the dust and low-visibility warning for today, gold losing 16% this year (its worst in 13 years), and 33 land decisions across 13 governorates. The village page is publishing again after the pause, with the AI-content label switched on before each post, and the podcast is building its next episode on Yeti Airlines 691.
 
 ## What I work on
 
