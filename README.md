@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 24, 2026** — Three shorts on the Egypt news channel: the dust and low-visibility warning for today, gold losing 16% this year (its worst in 13 years), and 33 land decisions across 13 governorates. The village page is publishing again after the pause, with the AI-content label switched on before each post, and the podcast is building its next episode on Yeti Airlines 691.
+**December 25, 2026** — One news short overnight, an update to the Dairut building collapse as the toll changed, which is the rule now: a story that moves gets a new short rather than an edit to the old one. On the pages side the AI-content label is now set before publishing instead of after, on the same composer path, and the old composer is working again.
 
 ## What I work on
 
