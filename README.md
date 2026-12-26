@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 25, 2026** — One news short overnight, an update to the Dairut building collapse as the toll changed, which is the rule now: a story that moves gets a new short rather than an edit to the old one. On the pages side the AI-content label is now set before publishing instead of after, on the same composer path, and the old composer is working again.
+**December 26, 2026** — Two shorts on the Egypt news channel: three Egyptian sailors on a tanker hit by drones in the Gulf, and a 30-day closure on part of Galaa Street in Ramses with the detour. The podcast side is the real work today: uploads have been stalled since 22 December, 27 finished episodes are sitting in stock, and two of them carry a broken on-screen timestamp that has to be fixed before episode 35 airs on the 28th.
 
 ## What I work on
 
