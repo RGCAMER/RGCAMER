@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 26, 2026** — Two shorts on the Egypt news channel: three Egyptian sailors on the tanker hit by drones in the Gulf, and a 30-day closure on part of Galaa Street in Ramses with the detour. The podcast is carrying 27 finished episodes in stock, with on-screen timing fixes going in ahead of episode 35 on 28 December.
+**December 27, 2026** — Two shorts on the Egypt news channel this morning: the train collision at Toukha in Dakahlia, and the new health-insurance facilitations for people who cannot pay. The pages ran their full slate too — the village weather card, Hollywood's three films and the security page's slots — with the AI-content label on the posts.
 
 ## What I work on
 
