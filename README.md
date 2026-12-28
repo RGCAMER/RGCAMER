@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 27, 2026** — Two shorts on the Egypt news channel this morning: the train collision at Talkha in Dakahlia, and the new health-insurance facilitations for people who cannot pay. The pages ran their full slate too — the village weather card, Hollywood's three films and the security page's slots — with the AI-content label on the posts.
+**December 28, 2026** — Four shorts on the Egypt news channel by mid-morning: Egypt's warning over Sudan, the presidential ratification of EGP 2.5bn for the prosthetics complex, the teachers-placement decision, and the parliament request on the bread loaf. On the podcast side episode 35 is up in its corrected cut and scheduled, and the next script, United 811, is written.
 
 ## What I work on
 
