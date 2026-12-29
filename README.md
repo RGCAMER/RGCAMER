@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 28, 2026** — Four shorts on the Egypt news channel by mid-morning: Egypt's warning over Sudan, the presidential ratification of EGP 2.5bn for the prosthetics complex, the teachers-placement decision, and the parliament request on the bread loaf. On the podcast side episode 35 is up in its corrected cut and scheduled, and the next script, United 811, is written.
+**December 29, 2026** — The Banque Misr story on its new limits for digital apps outside Egypt is cut and out on Facebook and TikTok this morning. The documentary channel is holding two slots a day: episode 28 up from noon, episode 29 queued for 6 PM, and the United 811 script in production. Teamtox publishing ran its noon slot across YouTube, TikTok and Facebook.
 
 ## What I work on
 
