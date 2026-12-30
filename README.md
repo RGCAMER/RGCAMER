@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 29, 2026** — The Banque Misr story on its new limits for digital apps outside Egypt is cut and out on Facebook and TikTok this morning. The documentary channel is holding two slots a day: episode 28 up from noon, episode 29 queued for 6 PM, and the United 811 script in production. Teamtox publishing ran its noon slot across YouTube, TikTok and Facebook.
+**December 30, 2026** — Seven shorts on the Egypt news channel before mid-morning, from the new limits on banking apps used from outside Egypt across the state banks and InstaPay, to the property-tax exemption deadline on 31 December and a licensing route plus social protection for delivery riders from the labour ministry. The documentary channel is holding two slots a day: episode 31 up from noon, episode 32 queued for 6 PM. Teamtox publishing ran its noon slot across YouTube, TikTok and Facebook.
 
 ## What I work on
 
