@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 30, 2026** — Seven shorts on the Egypt news channel before mid-morning, from the new limits on banking apps used from outside Egypt across the state banks and InstaPay, to the property-tax exemption deadline on 31 December and a licensing route plus social protection for delivery riders from the labour ministry. The documentary channel is holding two slots a day: episode 31 up from noon, episode 32 queued for 6 PM. Teamtox publishing ran its noon slot across YouTube, TikTok and Facebook.
+**December 31, 2026** — Three documentary slots to close the year: episode 34 up at noon, 35 at 6 PM and 36 at 9 PM. The Egypt news channel put up the education ministry's decision opening contracting to teachers past 45 this morning, with the noon story on the prime minister's plan to track the prices of key goods out at midday. The Turkish Airlines 981 episode is uploaded and scheduled for 7 January, and the Alaska 261 script is in progress.
 
 ## What I work on
 
