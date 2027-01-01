@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**December 31, 2026** — Three documentary slots to close the year: episode 34 up at noon, 35 at 6 PM and 36 at 9 PM. The Egypt news channel put up the education ministry's decision opening contracting to teachers past 45 this morning, with the noon story on the prime minister's plan to track the prices of key goods out at midday. The Turkish Airlines 981 episode is uploaded and scheduled for 7 January, and the Alaska 261 script is in progress.
+**January 1, 2027** — Opened the year on the documentary channel with episode 37 at noon and episode 38 set for 6 PM; the Spanair 5022 episode is uploaded and scheduled for 9 January. On the Teamtox site the Facebook teen-accounts story is live in Arabic and English.
 
 ## What I work on
 
