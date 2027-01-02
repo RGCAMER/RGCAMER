@@ -4,7 +4,7 @@ Founder of [Teamtox](https://teamtox.com), social media account services for cli
 
 ## Now
 
-**January 1, 2027** — Opened the year on the documentary channel with episode 37 at noon and episode 38 set for 6 PM; the Spanair 5022 episode is uploaded and scheduled for 9 January. On the Teamtox site the Facebook teen-accounts story is live in Arabic and English.
+**January 2, 2027** — Four shorts on the Egypt news channel this morning, from EgyptAir suspending flights to six Arab destinations to the exam timetable for Egyptians studying abroad. The documentary channel put episode 41 up at noon with nine episodes finished and in stock, and the Spanair 5022 episode is scheduled for 9 January.
 
 ## What I work on
 
